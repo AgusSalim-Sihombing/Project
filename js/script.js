@@ -31,6 +31,7 @@ if (formLoginDosen) {
         const nidn = document.getElementById('login_nidn').value.trim();
         const pass = document.getElementById('login_pass_dosen').value;
 
+
         // Hardcode Dosen (NIDN: 12345, Pass: dosen123)
         if (nidn === '12345' && pass === 'dosen123') {
             alert('Login Berhasil! Selamat Datang Dosen.');
